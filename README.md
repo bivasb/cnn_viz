@@ -1,5 +1,17 @@
 # CNN Feature Map Visualizer
 
+**See what convolutional layers do to an image.**
+
+For machine learning students and educators.
+
+## How it works
+
+```text
+Input image → PyTorch convolution blocks → feature map grids
+```
+
+> Illustrative activations, not trained-model accuracy.
+
 See how convolutional layers transform an image into feature-map grids. Two small PyTorch examples explore a single block and a deeper two-block network.
 
 ## 👀 Example output
@@ -32,3 +44,7 @@ On Windows, activate with `.venv\Scripts\activate`. Both examples read `input.jp
 ## License
 
 Original code is provided under the [MIT license](LICENSE). Third-party components and media retain their own licenses and rights.
+
+---
+
+Explore more AI and engineering projects on [Bibhash Biswas's GitHub profile](https://github.com/bivasb).

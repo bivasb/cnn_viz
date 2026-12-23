@@ -6,8 +6,13 @@ For machine learning students and educators.
 
 ## How it works
 
-```text
-Input image → PyTorch convolution blocks → feature map grids
+```mermaid
+flowchart TD
+    A[Input image] --> B[PyTorch preprocessing]
+    B --> C[Convolution block 1]
+    C --> D[Feature map grid]
+    C --> E[Convolution block 2 in deeper example]
+    E --> F[Second feature map grid]
 ```
 
 > Illustrative activations, not trained-model accuracy.
